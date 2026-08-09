@@ -1,0 +1,141 @@
+.header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+padding: 20px 50px;
+
+background-color: #f8f5f0;
+border-bottom: 1px solid #e5e5e5;
+
+position: relative;
+}
+
+.left-section {
+display: flex;
+align-items: center;
+gap: 12px;
+}
+
+.logo {
+width: 60px;
+height: 60px;
+
+object-fit: cover;
+border-radius: 50%;
+}
+
+.brand-name {
+font-size: 24px;
+font-weight: 700;
+color: #2e2e2e;
+}
+
+.middle-section {
+display: flex;
+gap: 30px;
+}
+
+.middle-section a {
+text-decoration: none;
+color: #2e2e2e;
+font-weight: 500;
+}
+
+.middle-section a:hover {
+color: #556b2f;
+}
+
+.right-section {
+display: flex;
+align-items: center;
+gap: 15px;
+}
+
+.search-bar {
+width: 220px;
+padding: 10px;
+
+border: 1px solid #dcdcdc;
+border-radius: 6px;
+}
+
+.account-link,
+.cart-link {
+text-decoration: none;
+color: #2e2e2e;
+font-weight: 500;
+}
+
+.menu-btn {
+display: none;
+
+background: none;
+border: none;
+
+font-size: 30px;
+cursor: pointer;
+}
+
+
+
+@media (max-width: 768px) {
+
+.header {
+padding: 15px 20px;
+flex-wrap: wrap;
+}
+
+.brand-name {
+font-size: 18px;
+}
+
+.menu-btn {
+display: block;
+}
+
+.middle-section {
+display: none;
+
+
+width: 100%;
+
+flex-direction: column;
+
+gap: 15px;
+
+background: white;
+
+padding: 20px;
+
+margin-top: 15px;
+
+border-radius: 10px;
+
+
+}
+
+.middle-section.active {
+display: flex;
+}
+
+.right-section {
+width: 100%;
+
+
+margin-top: 15px;
+
+justify-content: space-between;
+
+
+}
+
+.search-bar {
+width: 140px;
+}
+
+.logo {
+width: 50px;
+height: 50px;
+}
+}

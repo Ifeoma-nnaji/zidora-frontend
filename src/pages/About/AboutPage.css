@@ -1,0 +1,17 @@
+.about-page {
+max-width: 900px;
+margin: 0 auto;
+padding: 80px 30px;
+}
+
+.about-page h1 {
+text-align: center;
+margin-bottom: 40px;
+}
+
+.about-page p {
+font-size: 18px;
+line-height: 1.8;
+margin-bottom: 25px;
+color: #444;
+}

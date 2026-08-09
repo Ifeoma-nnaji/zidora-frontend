@@ -1,0 +1,35 @@
+.checkout-page {
+  max-width: 800px;
+  margin: 60px auto;
+  padding: 20px;
+}
+
+.checkout-page h1 {
+  margin-bottom: 30px;
+}
+
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.checkout-form input,
+.checkout-form textarea {
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.checkout-form textarea {
+  min-height: 120px;
+}
+
+.place-order-btn {
+  padding: 15px;
+  border: none;
+  background-color: #556b2f;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
